@@ -5,7 +5,7 @@
 <h1 align="center">NzSeries</h1>
 
 <p align="center">
-  App para Windows para ver <strong>séries, filmes e animes de graça</strong>, tudo num lugar só.
+  App gratuito para Windows para assistir <strong>séries, filmes e animes</strong>, tudo num só lugar.
 </p>
 
 <p align="center">
