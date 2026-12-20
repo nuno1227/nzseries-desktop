@@ -1,87 +1,69 @@
 <p align="center">
-  <img src="imagens/nzseries.png" alt="Logo do NzSeries" width="88" height="88">
+  <img src="imagens/nzseries.png" alt="Logo do NzSeries" width="96" height="96">
 </p>
 
 <h1 align="center">NzSeries</h1>
 
 <p align="center">
-  <strong>Filmes, séries e animes num app leve para Windows.</strong><br>
-  Quando bater a dúvida do que assistir, é só chamar a Zizi.
+  App para Windows para ver <strong>séries, filmes e animes de graça</strong>, tudo num lugar só.
 </p>
 
 <p align="center">
-  <a href="https://github.com/nuno1227/nzseries-desktop/releases/latest"><img alt="Última versão" src="https://img.shields.io/github/v/release/nuno1227/nzseries-desktop?label=vers%C3%A3o&color=e11d48&style=for-the-badge"></a>
-  <a href="https://github.com/nuno1227/nzseries-desktop/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/nuno1227/nzseries-desktop/total?label=downloads&color=1f2937&style=for-the-badge"></a>
-  <img alt="Windows 10 e 11, 64 bits" src="https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-1f2937?style=for-the-badge&logo=windows&logoColor=white">
+  <a href="https://github.com/nuno1227/nzseries-desktop/releases/latest"><img alt="Baixar para Windows" src="https://img.shields.io/badge/Baixar_para_Windows-e11d48?style=for-the-badge&logo=windows&logoColor=white"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/nuno1227/nzseries-desktop/releases/latest"><strong>⬇ Baixar para Windows</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://series.nzapps.online/"><strong>Abrir no navegador</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/nuno1227/nzseries-desktop/releases">Histórico de versões</a>
+  <a href="https://github.com/nuno1227/nzseries-desktop/releases/latest"><img alt="Última versão" src="https://img.shields.io/github/v/release/nuno1227/nzseries-desktop?label=vers%C3%A3o&color=18181b&style=flat-square"></a>
+  <a href="https://github.com/nuno1227/nzseries-desktop/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/nuno1227/nzseries-desktop/total?label=downloads&color=18181b&style=flat-square"></a>
+  <img alt="Windows 10 e 11, 64 bits" src="https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-18181b?style=flat-square">
+  <img alt="Grátis" src="https://img.shields.io/badge/pre%C3%A7o-gr%C3%A1tis-18181b?style=flat-square">
 </p>
 
 <br>
 
-![Início do NzSeries com o título em destaque e o Top 10 da semana](imagens/nzseries-inicio.webp)
+<p align="center">
+  <img src="imagens/nzseries-tela-inicial.webp" alt="Tela inicial do NzSeries com o título em destaque e o Top 10 da semana" width="900">
+</p>
+
+<br>
+
+## Por que usar
+
+- **Tudo num lugar só.** Filmes, séries e animes no mesmo app, sem pular de site em site.
+- **De graça.** Sem assinatura e sem pagar nada.
+- **Leve.** App nativo para Windows, com reprodução estável pelo MPV.
+- **Sempre atualizado.** O app avisa quando sai versão nova e se atualiza sozinho.
 
 ## O que tem no app
 
 | | |
 |---|---|
-| 🎬 **Catálogo num lugar só** | Filmes, séries e animes, com destaques animados e Top 10 da semana. |
-| 🤖 **Zizi, sua assistente** | Conte o que você quer ver e ela indica títulos do catálogo. |
+| 🔥 **Top 10 da semana** | Os filmes e séries do momento, com destaques animados no topo. |
 | 📺 **Fichas completas** | Elenco, temporadas, episódios e sugestões parecidas. |
-| ⭐ **Minha Lista e histórico** | Salve o que quer ver depois e continue de onde parou. |
+| ⭐ **Minha Lista** | Guarde o que você quer ver depois. |
+| ⏯️ **Continuar assistindo** | O histórico lembra onde você parou. |
 | 👥 **Perfis** | Cada pessoa da casa com a sua lista. |
-| ▶️ **Player MPV** | Reprodução leve e estável, direto no app. |
-| 🎲 **Surpreenda-me** | Uma roleta escolhe algo pra você quando nada decide. |
-| 🔄 **Atualização automática** | O app avisa quando sai versão nova e se atualiza sozinho. |
+| 🎲 **Surpreenda-me** | Uma roleta escolhe algo quando nada decide. |
 
-<table>
-  <tr>
-    <td width="50%"><img src="imagens/nzseries-ficha.webp" alt="Ficha de uma série com elenco, episódios e sugestões parecidas"></td>
-    <td width="50%"><img src="imagens/nzseries-zizi.webp" alt="Painel da Zizi aberto com sugestões rápidas"></td>
-  </tr>
-  <tr>
-    <td align="center"><sub>Ficha do título, com episódios e sugestões</sub></td>
-    <td align="center"><sub>A Zizi pronta pra indicar o que assistir</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="imagens/nzseries-ficha.webp" alt="Ficha de uma série com elenco, episódios e sugestões parecidas" width="900">
+  <br>
+  <sub>Ficha do título, com temporadas, episódios e sugestões</sub>
+</p>
 
 ## Como instalar
 
 1. Abra a [versão mais recente](https://github.com/nuno1227/nzseries-desktop/releases/latest).
-2. Em **Assets**, baixe o `NzSeries_<versão>_x64-setup.exe`.
+2. Em **Assets**, baixe o arquivo `NzSeries_<versão>_x64-setup.exe`.
 3. Execute o instalador e abra o **NzSeries** pelo menu Iniciar.
 
 > [!TIP]
-> Se o Windows mostrar o aviso do SmartScreen, clique em **Mais informações** e depois em **Executar assim mesmo**. O aviso aparece porque o instalador ainda não tem certificado pago de assinatura.
+> Se o Windows mostrar o aviso do SmartScreen, clique em **Mais informações** e depois em **Executar assim mesmo**. O aviso aparece porque o instalador não tem certificado pago de assinatura.
 
-Já usa o app? As versões novas chegam sozinhas, e você também pode conferir em **Atualizações**, na barra lateral.
-
-## Conheça a Zizi
-
-A Zizi fica no canto inferior esquerdo. Clique nela, conte o que você está com vontade de ver ou como foi o seu dia, e continue a conversa para refinar as indicações. Cada título que ela sugere abre direto na ficha.
-
-<p align="center">
-  <img src="imagens/zizi-animada.gif" alt="A Zizi flutua no canto inferior esquerdo e o painel de conversa se abre" width="720">
-</p>
-
-## Novidades da 0.7.0
-
-- Cores repaginadas: grafite com o vermelho da marca.
-- Ao abrir um título, o pôster clicado voa até a ficha.
-- Trilhos com perspectiva: os cartões das bordas recuam enquanto você rola.
-- Números do Top 10 em contorno, que se preenchem ao passar o mouse.
-- Roleta **Surpreenda-me** com filtro por Tudo, Filmes, Séries e Animes.
-
-Veja todas as mudanças no [histórico de versões](https://github.com/nuno1227/nzseries-desktop/releases).
+Já tem o app? As versões novas chegam sozinhas. O que mudou em cada uma está no [histórico de versões](https://github.com/nuno1227/nzseries-desktop/releases).
 
 ## Sobre este repositório
 
-Esta é a página de distribuição do NzSeries para Windows. Cada versão traz o instalador e as notas da publicação. O `latest.json` e a assinatura `.sig` são usados pelo atualizador integrado.
+Aqui ficam só os instaladores do NzSeries para Windows. O `latest.json` e os arquivos `.sig` de cada versão são usados pelo atualizador do app.
 
 <p align="center"><sub>Feito por <a href="https://desgramapelada.cv">Nunebas</a></sub></p>
