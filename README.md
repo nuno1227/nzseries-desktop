@@ -25,7 +25,7 @@
 
 <br>
 
-![Início do NzSeries com o título em destaque e o Top 10 da semana](imagens/nzseries-home.webp)
+![Início do NzSeries com o título em destaque e o Top 10 da semana](imagens/nzseries-inicio.webp)
 
 ## O que tem no app
 
